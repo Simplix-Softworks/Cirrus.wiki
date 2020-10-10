@@ -1,4 +1,4 @@
-- Maven and Gradle dependencies
+- [Project setup](https://github.com/Simplix-Softworks/Cirrus/wiki/Project-setup)
 - Menus
   -   A simple one page menu
   -   A multi page menu
