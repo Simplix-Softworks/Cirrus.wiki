@@ -5,8 +5,8 @@ Welcome to the developer documentation of Cirrus. On the following pages you wil
 ## Content
 1. Maven and Gradle dependencies
 2. Menus
-2.1 A simple one page menu
-2.2 A multi page menu
-3. Configuration
+3. A simple one page menu
+4. A multi page menu
+5. Configuration
 
 
