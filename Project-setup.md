@@ -77,14 +77,14 @@ If you wish to use the automatic dependency installer, you can add the following
   "artifactId": "cirrus-bungeecord", 
   "version": "1.0-SNAPSHOT",
   "platform": "BUNGEECORD",
-  "type": "library"  
+  "type": "shared-library"  
 },
 {
   "groupId": "dev.simplix.cirrus",  
   "artifactId": "cirrus-spigot", 
   "version": "1.0-SNAPSHOT",
   "platform": "SPIGOT",
-  "type": "library"  
+  "type": "shared-library"  
 }
 ```
 SimplixCore will automatically choose the correct dependency for your platform. Please be sure that you have the `simplixsoft-public` repository inside your `repositories` section of `dependencies.json`:
