@@ -2,4 +2,6 @@
 - Menus
   -   A simple one page menu
   -   A multi page menu
-- [Configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration)
+- Configuration
+  -   [Menu configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration)
+  -   Item configuration
