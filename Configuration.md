@@ -152,6 +152,8 @@ This is the default configuration file for `MenuConfiguration`s which is shipped
 ## MultiPageMenuConfiguration
 The configuration class for multi page inventories (`dev.simplix.cirrus.api.model.MultiPageMenuConfiguration`) is extending the base class `MenuConfiguration`. This means a `MultiPageMenuConfiguration` automatically contains all properties from the base `MenuConfiguration` (see above).
 
+This configuration type is only needed for menus that are extending `MultiPageMenu`.
+
 Additionally the multi page configuration adds the following properties:
 
 - An item stack model that is shown as a "next page item"
