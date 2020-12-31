@@ -7,6 +7,6 @@ Welcome to the developer documentation of Cirrus. On the following pages you wil
 2. Menus
 3. A simple one page menu
 4. A multi page menu
-5. Configuration
+5. [Configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration)
 
 
