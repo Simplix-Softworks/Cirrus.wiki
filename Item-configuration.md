@@ -13,7 +13,7 @@ You can add the glow effect by using the following nbt structure:
   ],
   "Enchantments": [
     {
-      "id": "minecraft:efficiency"
+      "id": "minecraft:efficiency",
       "lvl": 1
     }
   ]
@@ -31,7 +31,7 @@ Like above just without hiding the enchantment attributes.
   ],
   "Enchantments": [
     {
-      "id": "minecraft:efficiency"
+      "id": "minecraft:efficiency",
       "lvl": 1
     }
   ]
