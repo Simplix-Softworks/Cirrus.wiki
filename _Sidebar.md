@@ -1,6 +1,6 @@
 - [Project setup](https://github.com/Simplix-Softworks/Cirrus/wiki/Project-setup)
 - [ItemStackWrapper](https://github.com/Simplix-Softworks/Cirrus/wiki/ItemStackWrapper)
-- Action Handlers
+- [Action Handlers](https://github.com/Simplix-Softworks/Cirrus/wiki/Action-Handlers)
 - Menus
   -   ItemStackWrapper
   -   Configurable Menus
