@@ -1,7 +1,9 @@
 - [Project setup](https://github.com/Simplix-Softworks/Cirrus/wiki/Project-setup)
 - Menus
-  -   A simple one page menu
-  -   A multi page menu
+  -   ItemStackWrapper
+  -   Configurable Menus
+    -    Single page menus
+    -    Multi page menus
 - Configuration
   -   [Menu configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration)
   -   [Item configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Item-configuration)
