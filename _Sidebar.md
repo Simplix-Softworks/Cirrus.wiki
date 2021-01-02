@@ -2,8 +2,8 @@
 - Menus
   -   ItemStackWrapper
   -   Configurable Menus
-    -    Single page menus
-    -    Multi page menus
+    1.    Single page menus
+    2.    Multi page menus
 - Configuration
   -   [Menu configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration)
   -   [Item configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Item-configuration)
