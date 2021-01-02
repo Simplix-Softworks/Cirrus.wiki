@@ -1,7 +1,7 @@
 # ItemStackWrapper
 Since Cirrus aims for platform independence, we need to wrap an actual platform dependent `ItemStack` inside an abstraction. This abstraction is called `ItemStackWrapper`.
 
-## Design descisions
+## Design decisions
 To minimize the development effort on all current platforms, Cirrus uses on currently all platforms the [ItemStack class of Protocolize](https://github.com/Exceptionflug/protocolize/blob/master/protocolize-items/src/main/java/de/exceptionflug/protocolize/items/ItemStack.java). Converting from an `de.exceptionflug.protocolize.items.ItemStack` to a `org.bukkit.inventory.ItemStack` is possible using the `Converters` class on the bukkit platform.
 ```java
 ItemStack bukkitItemStack = Converters.convert(protocolizeItemStack, ItemStack.class);
