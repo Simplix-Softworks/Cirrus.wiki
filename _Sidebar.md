@@ -4,4 +4,4 @@
   -   A multi page menu
 - Configuration
   -   [Menu configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration)
-  -   Item configuration
+  -   [Item configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Item-configuration)
