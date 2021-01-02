@@ -2,8 +2,8 @@
 - [ItemStackWrapper](https://github.com/Simplix-Softworks/Cirrus/wiki/ItemStackWrapper)
 - [Action Handlers](https://github.com/Simplix-Softworks/Cirrus/wiki/Action-Handlers)
 - Menus
-  -   ItemStackWrapper
-  -   Configurable Menus
+  -   [Configurable Menus](https://github.com/Simplix-Softworks/Cirrus/wiki/Configurable-menus)
+  -   Unconfigurable Menus
 - Configuration
   -   [Menu configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration)
   -   [Item configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Item-configuration)
