@@ -73,7 +73,7 @@ This how it looks in json:
     ]  
   },
   "amount": 1,
-  "durability": -1,
+  "durability": -1 
   "actionHandler": "noAction",  
   "actionArguments": [],  
   "slots": [13],  
@@ -81,6 +81,12 @@ This how it looks in json:
     "SkullOwner": "Exceptionflug"  
   }  
 }
+```
+### LocalizedItemStackModel
+There is a business model out there which is sometimes referenced by the API. If you have to convert an `ItemStackModel` to a `LocalizedItemStackModel` you can do this by using the `Localizer` class.
+```java
+LocalizedItemStackModel localizedModel = Localizer.localize(itemStackModel, Locale.ENGLISH /** or whatever locale you want **/);
+// You can additionally pass your replacements to the method
 ```
 
 ## MenuConfiguration
@@ -152,15 +158,13 @@ This is the default configuration file for `MenuConfiguration`s which is shipped
 ## MultiPageMenuConfiguration
 The configuration class for multi page inventories (`dev.simplix.cirrus.api.model.MultiPageMenuConfiguration`) is extending the base class `MenuConfiguration`. This means a `MultiPageMenuConfiguration` automatically contains all properties from the base `MenuConfiguration` (see above).
 
-This configuration type is only needed for menus that are extending `MultiPageMenu`.
-
 Additionally the multi page configuration adds the following properties:
 
 - An item stack model that is shown as a "next page item"
 - An item stack model that is shown as a "previous page item"
 
 ### Skeleton
-This is the default configuration file for `MultiPageMenuConfiguration`s which is shipped with Cirrus. This file will automatically generated if no configuration file exists for your inventory.
+This is the default configuration file for `MultiPageMenuConfiguration`s which is shipped with Cirrus. This file will be automatically generated if no configuration file exists for your inventory.
 ```json
 {  
   "title": {  
