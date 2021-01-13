@@ -6,3 +6,4 @@
 - Configuration
   -   [Menu configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration)
   -   [Item configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Item-configuration)
+- A full example
