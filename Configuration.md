@@ -49,7 +49,7 @@ The item stack model class (`dev.simplix.cirrus.api.model.ItemStackModel`) is re
 - The action handler id of the item stack (default set to `noAction`)
 - An optional array of strings used as arguments for an action handler call
 - An optional int array for slots
-- An optional NBT tag stored as json object
+- An optional NBT tag stored as JSON object
 
 ### Skeleton
 This how it looks in json:
@@ -73,7 +73,7 @@ This how it looks in json:
     ]  
   },
   "amount": 1,
-  "durability": -1 
+  "durability": -1, 
   "actionHandler": "noAction",  
   "actionArguments": [],  
   "slots": [13],  
