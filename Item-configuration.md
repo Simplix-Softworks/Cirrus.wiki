@@ -56,7 +56,9 @@ If you don't want the client to resolve the skin by name or you want to show a c
     "Name": "Something but must not empty",
     "Properties": {
       "textures": [
-        "value": "Base64 encoded skin data"
+        {
+          "value": "Base64 encoded skin data"
+        }
       ]
     }
   }
