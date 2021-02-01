@@ -55,9 +55,9 @@ If you don't want the client to resolve the skin by name or you want to show a c
   "SkullOwner": {
     "Name": "Something but must not empty",
     "Properties": {
-      "textures": {
+      "textures": [
         "value": "Base64 encoded skin data"
-      }
+      ]
     }
   }
 }
