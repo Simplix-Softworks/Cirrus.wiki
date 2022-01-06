@@ -1,7 +1,9 @@
 # Maven dependencies
-You need to add some dependencies in order to work with Cirrus. Please ensure you are using the latest version of the dependencies. This article may not contain up to date version numbers of dependencies.
-## Cirrus
-Repository:
+You need to add some dependencies in order to work with Cirrus. Please ensure you are using the latest version of the dependencies. This article may not contain up-to-date version numbers of dependencies.
+
+Replace ```VERSION``` with the latest Cirrus version.
+
+## Repositories:
 ```xml
 <repository>
   <id>simplixsoft-public</id>
@@ -15,32 +17,23 @@ For Spigot also add:
   <url>https://mvn.exceptionflug.de/repository/exceptionflug-public/</url>
 </repository>
 ```
-Dependency:
+## Dependencies
 ```xml
 <dependency>  
   <groupId>dev.simplix.cirrus</groupId>
   <artifactId>cirrus-common</artifactId>
-  <version>1.0-SNAPSHOT</version>
+  <version>VERSION</version>
   <scope>provided</scope>
 </dependency>
 ```
 
-Dependency:
+### Spigot
 ```xml
 <dependency>  
-  <groupId>dev.simplix.core</groupId>  
-  <artifactId>simplixcore-common</artifactId>  
-  <version>VERSION</version>  
-  <scope>provided</scope>  
-</dependency>
-```
-Spigot
-```xml
-<dependency>  
-  <groupId>dev.simplix.core</groupId>  
-  <artifactId>simplixcore-spigot</artifactId>  
-  <version>VERSION</version>  
-  <scope>provided</scope>  
+  <groupId>dev.simplix.cirrus</groupId>
+  <artifactId>cirrus-spigot</artifactId>
+  <version>VERSION</version>
+  <scope>provided</scope>
 </dependency>
 <dependency>  
   <groupId>dev.simplix</groupId>  
@@ -50,31 +43,23 @@ Spigot
 </dependency>
 ```
 
-BungeeCord
+### BungeeCord
 ```xml
 <dependency>  
-  <groupId>dev.simplix.core</groupId>  
-  <artifactId>simplixcore-bungeecord</artifactId>  
-  <version>VERSION</version>  
-  <scope>provided</scope>  
+  <groupId>dev.simplix.cirrus</groupId>
+  <artifactId>cirrus-bungeecord</artifactId>
+  <version>VERSION</version>
+  <scope>provided</scope>
 </dependency>
 ```
 
-Velocity
+### Velocity
 ```xml
 <dependency>  
-  <groupId>dev.simplix.core</groupId>  
-  <artifactId>simplixcore-bungeecord</artifactId>  
-  <version>VERSION</version>  
-  <scope>provided</scope>  
+  <groupId>dev.simplix.cirrus</groupId>
+  <artifactId>cirrus-velocity</artifactId>
+  <version>VERSION</version>
+  <scope>provided</scope>
 </dependency>
 ```
-
-
-
-
-```
-**Notice:** You also need Protocolize on Spigot since the Cirrus api is completely built on top of Protocolize.
-
-# Setup
 
