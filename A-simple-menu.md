@@ -1,4 +1,4 @@
-# An annotated example
+# A simple menu
 This example is written for the BungeeCord platform, but things are similar on Spigot.
 ## Creating the project
 Set up your project as described in [Project setup](https://github.com/Simplix-Softworks/Cirrus/wiki/Project-setup). After that you will have a Maven (or Gradle) project and a plugin main class (and a plugin.yml file of course) annotated with `SimplixApplication`. Just like that:
