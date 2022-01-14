@@ -23,6 +23,12 @@ Let's create our menu class from scratch. Our menu will be a simple single-page 
 
 The class should look like this:
 ```java
+import dev.simplix.cirrus.common.business.PlayerWrapper;
+import dev.simplix.cirrus.common.configuration.MenuConfiguration;
+import dev.simplix.cirrus.common.menus.SimpleMenu;
+import dev.simplix.cirrus.common.model.CallResult;
+import java.util.Locale;
+
 public class ExampleMenu extends SimpleMenu {  
   
   public ExampleMenu(PlayerWrapper player, MenuConfiguration configuration) {  
