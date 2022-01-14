@@ -47,7 +47,7 @@ public class ExamplePlugin extends JavaPlugin {
 
 ```
 
-Full example Spigot Cirrus setup [here](https://github.com/Simplix-Softworks/Cirrus/tree/master/cirrus-spigot-example).
+A full Spigot-Cirrus setup can be found [here](https://github.com/Simplix-Softworks/Cirrus/tree/master/cirrus-spigot-example).
 
 ### BungeeCord
 ```xml
@@ -73,7 +73,7 @@ public class ExamplePlugin extends Plugin {
 
 ```
 
-Full example BungeeCord Cirrus setup [here](https://github.com/Simplix-Softworks/Cirrus/tree/master/cirrus-bungeecord-example).
+Full BungeeCord-Cirrus setup [here](https://github.com/Simplix-Softworks/Cirrus/tree/master/cirrus-bungeecord-example).
 
 ### Velocity
 ```xml
