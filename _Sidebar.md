@@ -1,5 +1,5 @@
 - [Project setup](https://github.com/Simplix-Softworks/Cirrus/wiki/Project-setup)
-- [An annotated example](https://github.com/Simplix-Softworks/Cirrus/wiki/An-annotated-example)
+- [Your first menu](https://github.com/Simplix-Softworks/Cirrus/wiki/Your-first-menu)
 - [ItemStackWrapper](https://github.com/Simplix-Softworks/Cirrus/wiki/ItemStackWrapper)
 - [Action Handlers](https://github.com/Simplix-Softworks/Cirrus/wiki/Action-Handlers)
 - Menus
