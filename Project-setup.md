@@ -17,16 +17,7 @@ For Spigot also add:
   <url>https://mvn.exceptionflug.de/repository/exceptionflug-public/</url>
 </repository>
 ```
-## Dependencies
-```xml
-<dependency>  
-  <groupId>dev.simplix.cirrus</groupId>
-  <artifactId>cirrus-common</artifactId>
-  <version>VERSION</version>
-  <scope>provided</scope>
-</dependency>
-```
-
+## Dependencies & Initialization 
 ### Spigot
 ```xml
 <dependency>  
@@ -43,6 +34,19 @@ For Spigot also add:
 </dependency>
 ```
 
+```java
+import dev.simplix.cirrus.spigot.CirrusSpigot;
+import org.bukkit.plugin.java.JavaPlugin;
+
+public class ExamplePlugin extends JavaPlugin {
+  
+  public void onEnable() {
+    CirrusSpigot.init(this);
+  }
+}
+
+```
+
 ### BungeeCord
 ```xml
 <dependency>  
@@ -51,6 +55,20 @@ For Spigot also add:
   <version>VERSION</version>
   <scope>provided</scope>
 </dependency>
+```
+
+```java
+
+import dev.simplix.cirrus.bungeecord.CirrusBungeeCord;
+import net.md_5.bungee.api.plugin.Plugin;
+
+public class ExamplePlugin extends Plugin {
+  @Override
+  public void onEnable() {
+      CirrusBungeeCord.init(this);
+  }
+}
+
 ```
 
 ### Velocity
@@ -62,4 +80,5 @@ For Spigot also add:
   <scope>provided</scope>
 </dependency>
 ```
+
 
