@@ -4,7 +4,7 @@ Welcome to the developer documentation of Cirrus. On the following pages, you wi
 
 ## Content
 - [Project setup](https://github.com/Simplix-Softworks/Cirrus/wiki/Project-setup)
-- [An annotated example](https://github.com/Simplix-Softworks/Cirrus/wiki/An-annotated-example)
+- [Your first menu](https://github.com/Simplix-Softworks/Cirrus/wiki/Your-first-menu)
 - [ItemStackWrapper](https://github.com/Simplix-Softworks/Cirrus/wiki/ItemStackWrapper)
 - [Action Handlers](https://github.com/Simplix-Softworks/Cirrus/wiki/Action-Handlers)
 - Menus
@@ -12,5 +12,3 @@ Welcome to the developer documentation of Cirrus. On the following pages, you wi
 - Configuration
   -   [Menu configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration)
   -   [Item configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Item-configuration)
-
-
