@@ -39,7 +39,6 @@ public class ExampleMenu extends SimpleMenu {
       title("Hello, {viewer}");  
       build();  
       player().sendMessage("It simply works :)");  
-      return CallResult.DENY_GRABBING;  
    });
  }  
 }
@@ -72,7 +71,7 @@ public class TestCommand extends Command {
   }
 }
 ```
-After that you can compile and package your plugin to test it on the server. When executing the `/test` command on your server, you will see the generated default configuration of the menu. Close the menu and let's get started to configure the menu.
+After that, you can compile and package your plugin to test it on the server. When executing the `/test` command on your server, you will see the generated default configuration of the menu. Close the menu and let's get started to configure the menu.
 
 ## Configuration
 Open the freshly created plugins/Cirrus/example.json in IntelliJ or any other text editor. If you are using the Cirrus Tooling plugin for IntelliJ, this will look like that: ![IntelliJ Cirrus Tooling](https://img.exceptionflug.de/idea64_3HwA1ZZM1E.png)
