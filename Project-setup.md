@@ -24,13 +24,11 @@ For Spigot also add:
   <groupId>dev.simplix.cirrus</groupId>
   <artifactId>cirrus-spigot</artifactId>
   <version>VERSION</version>
-  <scope>provided</scope>
-</dependency>
+´</dependency>
 <dependency>  
   <groupId>dev.simplix</groupId>  
   <artifactId>protocolize-api</artifactId>  
   <version>2.1.0</version>  
-  <scope>provided</scope>  
 </dependency>
 ```
 
@@ -55,7 +53,6 @@ A full Spigot-Cirrus setup can be found [here](https://github.com/Simplix-Softwo
   <groupId>dev.simplix.cirrus</groupId>
   <artifactId>cirrus-bungeecord</artifactId>
   <version>VERSION</version>
-  <scope>provided</scope>
 </dependency>
 ```
 
@@ -81,7 +78,6 @@ Full BungeeCord-Cirrus setup [here](https://github.com/Simplix-Softworks/Cirrus/
   <groupId>dev.simplix.cirrus</groupId>
   <artifactId>cirrus-velocity</artifactId>
   <version>VERSION</version>
-  <scope>provided</scope>
 </dependency>
 ```
 
