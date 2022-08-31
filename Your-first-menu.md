@@ -65,13 +65,20 @@ public class TestCommand extends Command {
   public void execute(CommandSender sender, String[] args) {
       if (sender instanceof ProxiedPlayer) {
           ProxiedPlayer proxy = (ProxiedPlayer) sender;
-          new ExampleMenu(Converters.convert(proxy, PlayerWrapper.class),
+          PlayerWrapper wrapper = Converters.convert(proxy, PlayerWrapper.class);
+          new ExampleMenu(,
                   Cirrus.configurationFactory().loadFile("plugins/Cirrus/example.json")).open();
       }
   }
 }
 ```
 After that, you can compile and package your plugin to test it on the server. When executing the `/test` command on your server, you will see the generated default configuration of the menu. Close the menu and let's get started to configure the menu.
+
+## Spigot
+Due to the way Spigot is internally built you will need to change the way your `Player` is converted to a `PlayerWrapper`
+```java
+final PlayerWrapper wrapper = Converters.getConverter(Player.class, PlayerWrapper.class).convert(player);
+```
 
 ## Configuration
 Open the freshly created plugins/Cirrus/example.json in IntelliJ or any other text editor. If you are using the Cirrus Tooling plugin for IntelliJ, this will look like that: ![IntelliJ Cirrus Tooling](https://img.exceptionflug.de/idea64_3HwA1ZZM1E.png)
@@ -109,3 +116,9 @@ Let's move to the `items` section of the json file. Let's change the default ite
 After saving the file reopen the menu ingame. You will see that our skull is now a TNT block. By clicking the TNT block, our menu title changes to greet you.
 
 Congratulations. You have created your first own menu using Cirrus.
+
+
+
+## Common setup issues:
+
+
